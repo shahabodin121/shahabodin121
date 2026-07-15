@@ -12,15 +12,15 @@
 
   <p>
       . I specialize in financial markets, developing trading bots, indicators , and automated trading solutions 
-      for platforms including MetaTrader, TradingView, cTrader, NinjaTrader, and others.
+      for platforms including MetaTrader, TradingView, cTrader, NinjaTrader, and others
   </p>
   <p>
       . On this page, I share practical tools and open-source code for traders and developers. 
       My goal is not only to provide useful trading utilities but also to help programmers learn, 
-      customize, and build upon these projects.
+      customize, and build upon these projects
   </p>
   <p>
-      . I hope you find the content valuable and useful.
+      . I hope you find the content valuable and useful
   </p>
 
   <h2>🛠️ Programming Skills</h2>
@@ -36,10 +36,19 @@
   </ul>
 
   <p>
-      🙏 Thank you for visiting, and I hope you enjoy the content.
+       Thank you for visiting, and I hope you enjoy the content.
       <br>
-      <strong>🚀 Happy coding and successful trading! 🚀</strong>
+      <strong> Happy coding and successful trading! 🚀</strong>
   </p>
+
+<p>
+        <strong>📱 Connect with me:</strong>
+    </p>
+    <ul>
+        <li>🔗 <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a></li>
+        <li>📨 <a href="https://t.me/yourusername" target="_blank">Telegram</a></li>
+        <li>📸 <a href="https://instagram.com/yourusername" target="_blank">Instagram</a></li>
+    </ul>
 
 </body>
 </html>
