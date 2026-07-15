@@ -7,7 +7,7 @@
 </head>
 <body>
 
-  <h1>Shahaboddin Raeesian</h1>
+  <h1> Shahaboddin Raeisian <span style="font-size: 0.6em; font-weight: normal;">(aka <strong>CoderRobo</strong> 🤖)</span></h1>
   <p><strong>⚙️ Software Developer & Algorithmic Trading Systems Engineer</strong></p>
 
   <p>
@@ -45,9 +45,9 @@
         <strong>📱 Connect with me:</strong>
     </p>
     <ul>
-        <li>🔗 <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a></li>
+        <li>🔗 <a href="https://www.linkedin.com/in/shahab-raeesian-53354a321/?skipRedirect=true" target="_blank">LinkedIn</a></li>
         <li>📨 <a href="https://t.me/yourusername" target="_blank">Telegram</a></li>
-        <li>📸 <a href="https://instagram.com/yourusername" target="_blank">Instagram</a></li>
+        <li>📸 <a href="https://t.me/CoderRobo" target="_blank">Instagram</a></li>
     </ul>
 
 </body>
