@@ -7,7 +7,7 @@
 </head>
 <body>
 
-  <h1> Shahaboddin Raeisian <span style="font-size: 0.6em; font-weight: normal;">(aka <strong>CoderRobo</strong> 🤖)</span></h1>
+  <h1> Shahabodin Raeisian <span style="font-size: 0.6em; font-weight: normal;">(aka <strong>CoderRobo</strong> 🤖)</span></h1>
   <p><strong>⚙️ Software Developer & Algorithmic Trading Systems Engineer</strong></p>
 
   <p>
